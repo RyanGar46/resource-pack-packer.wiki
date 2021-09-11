@@ -4,7 +4,7 @@ A config file is a file contains one or more configs. A config stores the settin
 
 ## Setup
 
-To create a config file, create a folder called configs in the program root. Now create a file called: "[pack name].json". Next copy and paste this into the file:
+To create a config file, create a folder called configs in the program root. Now create a file called: `[pack name].json`. Next copy and paste this into the file:
 ```json
 {
 	"directory": "#packdir/Classic 3D",
@@ -26,17 +26,28 @@ Look at the next section for how to fill out this
 
 ## Usage
 
-| Key               | Parent   | Value           | Description |
-|-------------------|----------|-----------------|-------------|
-| `directory`       | root     | string          |             |
-| `name_scheme`     | root     | string          |             |
-| `configs`         | root     |                 |             |
-| `mc_version`      | config   | string          |             |
-| `textures`        | config   | delete          |             |
-| `delete`          | textures | bool            |             |
-| `ignore`          | textures | list of strings |             |
-| `regenerate_meta` | config   | bool            |             |
-| `patches`         | config   | list of strings |             |
+| Key               | Parent   | Value           | Required | Description                                              |
+|-------------------|----------|-----------------|----------|----------------------------------------------------------|
+| `directory`       | root     | string          | True     | The pack directory.                                      |
+| `name_scheme`     | root     | string          | True     | What the final file is named.                            |
+| `configs`         | root     |                 | True     | A collection of configs.                                 |
+| `mc_version`      | config   | string          | True     | The Minecraft version as a string (e.g. 1.17.1).         |
+| `textures`        | config   | delete          | False    | Info About what it should do with textures.              |
+| `delete`          | textures | bool            | False    | Whether the textures should be deleted.                  |
+| `ignore`          | textures | list of strings | True     | What folders should not be deleted.                      |
+| `regenerate_meta` | config   | bool            | False    | Whether the pack format be changed based on the version. |
+| `patches`         | config   | list of strings | False    | All patches that should be applied to the pack.          |
+
+### Shortcuts
+
+Shortcuts are a way to gt rid of redundant info. Shortcuts should always have a `#` before it.
+
+| Shortcut  | Description                                |
+|-----------|--------------------------------------------|
+| packdir   | The location of your resource pack folder. |
+| name      | The name of the resource pack.             |
+| version   | The provided resource pack version.        |
+| mcversion | The provided Minecraft version.            |
 
 ## Examples
 ### Classic 3D
