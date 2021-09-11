@@ -1,0 +1,1 @@
+This will be the guide on how to use RPP. This wiki may not always be 100% up to date. All examples are from [Classic 3D](https://www.curseforge.com/minecraft/texture-packs/classic-3d) and some other projects that I have made.
