@@ -26,17 +26,17 @@ Look at the next section for how to fill out this
 
 ## Usage
 
-| Key             | Parent   | Value           | Description |
-|-----------------|----------|-----------------|--|
-| directory       | root     | string          |  |
-| name_scheme     | root     | string          |  |
-| configs         | root     |                 |  |
-| mc_version      | config   | string          |  |
-| textures        | config   | delete          |  |
-| delete          | textures | bool            |  |
-| ignore          | textures | list of strings |  |
-| regenerate_meta | config   | bool            |  |
-| patches         | config   | list of strings |  |
+| Key               | Parent   | Value           | Description |
+|-------------------|----------|-----------------|-------------|
+| `directory`       | root     | string          |             |
+| `name_scheme`     | root     | string          |             |
+| `configs`         | root     |                 |             |
+| `mc_version`      | config   | string          |             |
+| `textures`        | config   | delete          |             |
+| `delete`          | textures | bool            |             |
+| `ignore`          | textures | list of strings |             |
+| `regenerate_meta` | config   | bool            |             |
+| `patches`         | config   | list of strings |             |
 
 ## Examples
 ### Classic 3D
