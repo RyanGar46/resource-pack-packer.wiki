@@ -53,99 +53,191 @@ Shortcuts are a way to gt rid of redundant info. Shortcuts should always have a 
 ### Classic 3D
 ```json
 {
-	"directory": "#packdir/Classic 3D",
-	"name_scheme": "\u00A76\u00A7l#name v#version - #mcversion",
-	"configs": {
-		"1.17": {
-			"mc_version": "1.17",
-			"textures": {
-				"delete": true,
-				"ignore": [
-					"3d",
-					"gui"
-				]
-			},
-			"regenerate_meta": true
-		},
-		"1.16": {
-			"mc_version": "1.16",
-			"textures": {
-				"delete": true,
-				"ignore": [
-					"3d",
-					"gui"
-				]
-			},
-			"regenerate_meta": true,
-			"patches": [
-				"Classic 3D - 1.16 ores patch"
-			]
-		},
-		"1.15": {
-			"mc_version": "1.15",
-			"textures": {
-				"delete": true,
-				"ignore": [
-					"3d",
-					"gui"
-				]
-			},
-			"regenerate_meta": true,
-			"patches": [
-				"Classic 3D - 1.15 wall patch",
-				"Classic 3D - 1.16 ores patch"
-			]
-		},
-		"1.14": {
-			"mc_version": "1.14",
-			"textures": {
-				"delete": true,
-				"ignore": [
-					"3d",
-					"gui"
-				]
-			},
-			"regenerate_meta": true,
-			"patches": [
-				"Classic 3D - 1.15 wall patch",
-				"Classic 3D - 1.16 ores patch"
-			]
-		},
-		"1.13": {
-			"mc_version": "1.13",
-			"textures": {
-				"delete": true,
-				"ignore": [
-					"3d",
-					"gui"
-				]
-			},
-			"regenerate_meta": true,
-			"patches": [
-				"Classic 3D - 1.13 texture patch",
-				"Classic 3D - 1.15 wall patch",
-				"Classic 3D - 1.16 ores patch"
-			]
-		}
-	}
+  "directory": "#packdir/Classic 3D",
+  "name_scheme": "\u00A76\u00A7l#name v#version - #mcversion",
+  "configs": {
+    "1.17": {
+      "mc_version": "1.17",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true
+    },
+    "1.16": {
+      "mc_version": "1.16",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true,
+      "patches": [
+        "classic_3d_patch_1-16_ores"
+      ]
+    },
+    "1.15": {
+      "mc_version": "1.15",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true,
+      "patches": [
+        "classic_3d_patch_1-16_ores",
+        "classic_3d_patch_1-15_walls"
+      ]
+    },
+    "1.14": {
+      "mc_version": "1.14",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true,
+      "patches": [
+        "classic_3d_patch_1-16_ores",
+        "classic_3d_patch_1-15_walls"
+      ]
+    },
+    "1.13": {
+      "mc_version": "1.13",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true,
+      "patches": [
+        "classic_3d_patch_1-16_ores",
+        "classic_3d_patch_1-15_walls",
+        "classic_3d_patch_1-13_textures"
+      ]
+    }
+  }
+}
+```
+Classic 3D - Lite
+```json
+{
+  "directory": "#packdir/Classic 3D",
+  "name_scheme": "\u00A76\u00A7l#name - Lite v#version - #mcversion",
+  "configs": {
+    "1.17": {
+      "mc_version": "1.17",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true,
+      "patches": [
+        "classic_3d_lite_patch"
+      ]
+    },
+    "1.16": {
+      "mc_version": "1.16",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true,
+      "patches": [
+        "classic_3d_patch_1-16_ores",
+        "classic_3d_lite_patch"
+      ]
+    },
+    "1.15": {
+      "mc_version": "1.15",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true,
+      "patches": [
+        "classic_3d_patch_1-16_ores",
+        "classic_3d_patch_1-15_walls",
+        "classic_3d_lite_patch"
+      ]
+    },
+    "1.14": {
+      "mc_version": "1.14",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true,
+      "patches": [
+        "classic_3d_patch_1-16_ores",
+        "classic_3d_patch_1-15_walls",
+        "classic_3d_lite_patch"
+      ]
+    },
+    "1.13": {
+      "mc_version": "1.13",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "3d",
+          "gui"
+        ]
+      },
+      "regenerate_meta": true,
+      "patches": [
+        "classic_3d_patch_1-16_ores",
+        "classic_3d_patch_1-15_walls",
+        "classic_3d_patch_1-13_textures",
+        "classic_3d_lite_patch"
+      ]
+    }
+  }
 }
 ```
 ### Classic 3D - Mod Support
 ```json
 {
-	"directory": "#packdir/Classic 3D - Mod Support",
-	"name_scheme": "\u00A76\u00A7l#name v#version - #mcversion",
-	"configs": {
-    		"1.16": {
-    		"mc_version": "1.16",
-    		"textures": {
-    			"delete": true,
-    			"ignore": [
-    				"classic 3d"
-    			]
-    		},
-    		"regenerate_meta": true
-    	}
+  "directory": "#packdir/Classic 3D - Mod Support",
+  "name_scheme": "\u00A76\u00A7l#name v#version - #mcversion",
+  "dev": {
+    "dependencies": [
+      "classic_3d"
+    ]
+  },
+  "configs": {
+    "1.16": {
+      "mc_version": "1.16",
+      "textures": {
+        "delete": true,
+        "ignore": [
+          "classic_3d"
+        ]
+      },
+      "regenerate_meta": true
     }
+  }
 }
 ```
