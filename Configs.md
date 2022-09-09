@@ -10,7 +10,7 @@ To create a config file, create a folder called configs in your resource pack re
   "directory": "#workdir/resourcepack-repository",
   "name_scheme": "\u00A76\u00A7l#name v#version - #mcversion",
   "configs": {
-    "config name (normally version number)": {
+    "config name": {
       "mc_versions": [
         "1.16",
         "1.16.1",
